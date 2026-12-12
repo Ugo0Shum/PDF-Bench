@@ -1,0 +1,39 @@
+/* ==========================================================================
+   Vendored watermark fonts: self-hosted Google Fonts (SIL OFL 1.1).
+   Each @font-face is only fetched by the browser the first time its
+   font-family is actually used to render text, so declaring all of them
+   here costs nothing until someone picks one in the watermark panel.
+   ========================================================================== */
+
+@font-face { font-family: 'WM Inter'; src: url('vendor/fonts/inter-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Roboto'; src: url('vendor/fonts/roboto-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Open Sans'; src: url('vendor/fonts/open-sans-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Montserrat'; src: url('vendor/fonts/montserrat-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Poppins'; src: url('vendor/fonts/poppins-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Work Sans'; src: url('vendor/fonts/work-sans-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Rubik'; src: url('vendor/fonts/rubik-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Oswald'; src: url('vendor/fonts/oswald-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Bebas Neue'; src: url('vendor/fonts/bebas-neue-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Anton'; src: url('vendor/fonts/anton-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Archivo Black'; src: url('vendor/fonts/archivo-black-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Fjalla One'; src: url('vendor/fonts/fjalla-one-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Alfa Slab One'; src: url('vendor/fonts/alfa-slab-one-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Passion One'; src: url('vendor/fonts/passion-one-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Barlow Condensed'; src: url('vendor/fonts/barlow-condensed-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Staatliches'; src: url('vendor/fonts/staatliches-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Playfair Display'; src: url('vendor/fonts/playfair-display-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Merriweather'; src: url('vendor/fonts/merriweather-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Lora'; src: url('vendor/fonts/lora-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM PT Serif'; src: url('vendor/fonts/pt-serif-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Libre Baskerville'; src: url('vendor/fonts/libre-baskerville-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM JetBrains Mono'; src: url('vendor/fonts/jetbrains-mono-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Roboto Mono'; src: url('vendor/fonts/roboto-mono-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Space Mono'; src: url('vendor/fonts/space-mono-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM IBM Plex Mono'; src: url('vendor/fonts/ibm-plex-mono-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Dancing Script'; src: url('vendor/fonts/dancing-script-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Pacifico'; src: url('vendor/fonts/pacifico-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Caveat'; src: url('vendor/fonts/caveat-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Great Vibes'; src: url('vendor/fonts/great-vibes-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Sacramento'; src: url('vendor/fonts/sacramento-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Shadows Into Light'; src: url('vendor/fonts/shadows-into-light-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WM Permanent Marker'; src: url('vendor/fonts/permanent-marker-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
